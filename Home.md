@@ -10,7 +10,7 @@ An interactive web experience that combines visual art, poetic messages, and dyn
 
 **Colorful Sparkle:** Each wish is adorned with a colorful sparkle, creating a visually engaging display.
 
-**Randomized Transitions: **Transition phrases and edges are randomly selected for a diverse and unique user experience.
+**Randomized Transitions:** Transition phrases and edges are randomly selected for a diverse and unique user experience.
 
 **Multilingual Support:** Wishes are available in multiple languages, reflecting the global nature of the community.
 
@@ -26,7 +26,7 @@ Click anywhere on the page to toggle between the visual representation of the wi
 
 **boredyachtapeclub.eth:** For love to speak first. I wish for peace to come over us all, soothing our souls.
 
-**swallja.eth: **Certainty abandoned, forgiveness ordained. Apologies to ourselves, saying, "F**k it," and eating a hotpocket.
+**swallja.eth:** Certainty abandoned, forgiveness ordained. Apologies to ourselves, saying, "F**k it," and eating a hotpocket.
 
 ... and many more heartfelt wishes from the community!
 
